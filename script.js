@@ -7,7 +7,7 @@ document.documentElement.classList.add("js");
  * WhatsApp URL format: https://wa.me/374XXXXXXXXX (digits only).
  */
 const CONTACTS = {
-  telegram: { value: "@omgsop", url: "https://t.me/omgsop" },
+  telegram: { value: "@fujyx", url: "https://t.me/fujyx" },
   whatsapp: { value: "+374 98 53 10 07", url: "https://wa.me/37498531007" },
   email: { value: "deltdelt55@gmail.com", url: "mailto:deltdelt55@gmail.com" }
 };
