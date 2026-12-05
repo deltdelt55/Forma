@@ -14,7 +14,7 @@ const CONTACTS = {
 
 const translations = {
   hy: {
-    metaTitle: "FORMA — Պատվերով կայքերի ստեղծում",
+    metaTitle: "Foryx — Պատվերով կայքերի ստեղծում",
     metaDescription: "Ժամանակակից, արագ և հարմարավետ կայքեր բիզնեսի, ստարտափների և անձնական նախագծերի համար։",
     ogDescription: "Կայքերի դիզայն և մշակում՝ գաղափարից մինչև գործարկում։",
     skip: "Անցնել հիմնական բովանդակությանը",
@@ -114,7 +114,7 @@ const translations = {
   },
 
   ru: {
-    metaTitle: "FORMA — Создание сайтов на заказ",
+    metaTitle: "Foryx — Создание сайтов на заказ",
     metaDescription: "Современные, быстрые и удобные сайты для бизнеса, стартапов и личных проектов.",
     ogDescription: "Дизайн и разработка сайтов — от идеи до запуска.",
     skip: "Перейти к основному содержанию",
@@ -214,7 +214,7 @@ const translations = {
   },
 
   en: {
-    metaTitle: "FORMA — Custom Website Design & Development",
+    metaTitle: "Foryx — Custom Website Design & Development",
     metaDescription: "Modern, fast, and user-friendly websites for businesses, startups, and personal projects.",
     ogDescription: "Website design and development — from idea to launch.",
     skip: "Skip to main content",
