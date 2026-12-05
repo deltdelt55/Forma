@@ -14,6 +14,12 @@ const CONTACTS = {
 
 const translations = {
   hy: {
+    visitBot: "Բացել բոտը",
+    visitSite: "Բացել կայքը",
+    foryxCopy: "Իմ կայքն ու պատվերների Telegram բոտը։ Հաճախորդն ընտրում է ծառայությունը, նկարագրում խնդիրը, և հայտը հասնում է ինձ։",
+    nomaCopy: "Ճարտարապետական ստուդիայի պորտֆոլիո՝ նախագծերի պատկերասրահով և պատվերի ձևով։",
+    bladeCopy: "Բարբերշոփի կայք՝ գնացուցակով, վարպետների էջով և առցանց գրանցման օրինակով։",
+    liveProject: "Գործող նախագիծ",
     metaTitle: "Foryx — Պատվերով կայքերի ստեղծում",
     metaDescription: "Ժամանակակից, արագ և հարմարավետ կայքեր բիզնեսի, ստարտափների և անձնական նախագծերի համար։",
     ogDescription: "Կայքերի դիզայն և մշակում՝ գաղափարից մինչև գործարկում։",
@@ -71,27 +77,9 @@ const translations = {
     benefit6Title: "Թափանցիկ շփում",
     benefit6Text: "Քննարկում ենք առաջընթացը, համաձայնեցնում կարևոր որոշումները և պահպանում կապը մինչև գործարկումը։",
     workLabel: "Պորտֆոլիո",
-    workTitle: "Լուծումների տեսականին՝ գործող մակետներում",
-    workLead: "Այս աշխատանքները ցուցադրական նախագծեր են և ներկայացված են միայն դիզայնի մոտեցումը ցույց տալու համար։",
-    demoProject: "Ցուցադրական նախագիծ",
-    projectMonoTitle: "MONO — ճարտարապետական ստուդիա",
-    projectMonoType: "Կորպորատիվ կայք / Դիզայն / Մշակում",
-    projectMonoDescription: "Խստաշունչ և արտահայտիչ կայքի մակետ ճարտարապետական ստուդիայի համար, որտեղ առաջին պլանում են աշխատանքներն ու տարածության տեսողական լեզուն։",
-    projectMonoFeature1: "Խմբագրական ոճի անհամաչափ դասավորություն",
-    projectMonoFeature2: "Նախագծերի խոշոր տեսողական ներկայացում",
-    projectMonoFeature3: "Հստակ ուղի դեպի կապի բաժին",
-    projectNovaTitle: "NŌVA — ապրանքների խանութ",
-    projectNovaType: "Ինտերնետ խանութ / E-commerce",
-    projectNovaDescription: "Նուրբ և ժամանակակից առցանց խանութի մակետ՝ կենտրոնացած ապրանքի, նրա նյութերի և գնման հարմարավետության վրա։",
-    projectNovaFeature1: "Ապրանքակենտրոն գլխավոր էջ",
-    projectNovaFeature2: "Հարմար կատալոգի տեսողական կառուցվածք",
-    projectNovaFeature3: "Պարզ և նկատելի գնման կոճակներ",
-    projectPulseTitle: "PULSE — ստարտափ վահանակ",
-    projectPulseType: "Վեբ արտադրանք / UI / Պրոտոտիպ",
-    projectPulseDescription: "Վեբ արտադրանքի ինտերֆեյսի ցուցադրական մակետ, որը միավորում է կարևոր ցուցանիշները, գործունեության պատկերը և պարզ նավիգացիան։",
-    projectPulseFeature1: "Տվյալների հստակ տեսողական հիերարխիա",
-    projectPulseFeature2: "Հարմարավետ բջջային և համակարգչային տարբերակ",
-    projectPulseFeature3: "Ինտերֆեյսի ճկուն բաղադրիչներ",
+    workTitle: "Իմ աշխատանքները",
+    workLead: "Բացեք նախագիծը՝ կայքը կամ բոտը փորձելու համար։",
+    demoProject: "Դեմո նախագիծ",
     processLabel: "Գործընթացը",
     processTitle: "Գաղափարից գործարկում՝ չորս քայլով",
     step1Title: "Քննարկում ենք գաղափարը",
@@ -114,6 +102,12 @@ const translations = {
   },
 
   ru: {
+    visitBot: "Открыть бота",
+    visitSite: "Открыть сайт",
+    foryxCopy: "Мой сайт и Telegram-бот для заказов. Клиент выбирает услугу, описывает задачу, и заявка приходит мне в Telegram.",
+    nomaCopy: "Портфолио архитектурной студии с галереей проектов и формой брифа.",
+    bladeCopy: "Сайт барбершопа с ценами, мастерами и демоверсией записи на стрижку.",
+    liveProject: "Действующий проект",
     metaTitle: "Foryx — Создание сайтов на заказ",
     metaDescription: "Современные, быстрые и удобные сайты для бизнеса, стартапов и личных проектов.",
     ogDescription: "Дизайн и разработка сайтов — от идеи до запуска.",
@@ -171,27 +165,9 @@ const translations = {
     benefit6Title: "Прозрачное общение",
     benefit6Text: "Обсуждаем прогресс, согласовываем важные решения и остаёмся на связи на всём пути до запуска.",
     workLabel: "Портфолио",
-    workTitle: "Возможности решений — в действующих макетах",
-    workLead: "Это демонстрационные проекты, созданные исключительно для того, чтобы показать подход к дизайну. Они не являются заказами клиентов.",
-    demoProject: "Демонстрационный проект",
-    projectMonoTitle: "MONO — архитектурная студия",
-    projectMonoType: "Корпоративный сайт / Дизайн / Разработка",
-    projectMonoDescription: "Лаконичный и выразительный макет сайта архитектурной студии, где на первом плане — проекты и визуальный язык пространства.",
-    projectMonoFeature1: "Асимметричная editorial-композиция",
-    projectMonoFeature2: "Крупная визуальная подача проектов",
-    projectMonoFeature3: "Понятный путь к контактам",
-    projectNovaTitle: "NŌVA — магазин товаров",
-    projectNovaType: "Интернет-магазин / E-commerce",
-    projectNovaDescription: "Деликатный и современный макет интернет-магазина, сфокусированный на товаре, материалах и удобстве покупки.",
-    projectNovaFeature1: "Товар в центре главной страницы",
-    projectNovaFeature2: "Наглядная структура каталога",
-    projectNovaFeature3: "Простые и заметные кнопки покупки",
-    projectPulseTitle: "PULSE — панель стартапа",
-    projectPulseType: "Веб-продукт / UI / Прототип",
-    projectPulseDescription: "Демонстрационный интерфейс веб-продукта, объединяющий ключевые показатели, картину активности и простую навигацию.",
-    projectPulseFeature1: "Чёткая визуальная иерархия данных",
-    projectPulseFeature2: "Удобная мобильная и десктопная версии",
-    projectPulseFeature3: "Гибкие компоненты интерфейса",
+    workTitle: "Мои работы",
+    workLead: "Откройте проект, чтобы посмотреть сайт или попробовать бота.",
+    demoProject: "Демо",
     processLabel: "Процесс",
     processTitle: "От идеи до запуска — четыре шага",
     step1Title: "Обсуждаем идею и задачи",
@@ -214,6 +190,12 @@ const translations = {
   },
 
   en: {
+    visitBot: "Open bot",
+    visitSite: "Open website",
+    foryxCopy: "My studio website and Telegram order bot. Clients choose a service and describe their project, and I receive their request in Telegram.",
+    nomaCopy: "An architecture portfolio with a project gallery and a design brief form.",
+    bladeCopy: "A barbershop website with service prices, barber profiles and a demo booking form.",
+    liveProject: "Live project",
     metaTitle: "Foryx — Custom Website Design & Development",
     metaDescription: "Modern, fast, and user-friendly websites for businesses, startups, and personal projects.",
     ogDescription: "Website design and development — from idea to launch.",
@@ -271,27 +253,9 @@ const translations = {
     benefit6Title: "Transparent communication",
     benefit6Text: "We discuss progress, align on key decisions, and stay in touch throughout the journey to launch.",
     workLabel: "Portfolio",
-    workTitle: "Design possibilities, shown in working mockups",
-    workLead: "These are demonstration projects created solely to show my design approach. They are not presented as client commissions.",
-    demoProject: "Demonstration project",
-    projectMonoTitle: "MONO — architecture studio",
-    projectMonoType: "Corporate website / Design / Development",
-    projectMonoDescription: "A restrained yet expressive concept for an architecture studio, putting projects and the visual language of space at the forefront.",
-    projectMonoFeature1: "Asymmetric editorial composition",
-    projectMonoFeature2: "Large-scale visual project storytelling",
-    projectMonoFeature3: "A clear path to the contact section",
-    projectNovaTitle: "NŌVA — curated goods store",
-    projectNovaType: "E-commerce / Online store",
-    projectNovaDescription: "A refined, contemporary online store concept focused on the product, its materials, and an effortless shopping experience.",
-    projectNovaFeature1: "Product-led homepage composition",
-    projectNovaFeature2: "A clear and intuitive catalogue structure",
-    projectNovaFeature3: "Simple, visible purchase actions",
-    projectPulseTitle: "PULSE — startup dashboard",
-    projectPulseType: "Web product / UI / Prototype",
-    projectPulseDescription: "A demonstration web product interface that brings key metrics, activity patterns, and straightforward navigation together.",
-    projectPulseFeature1: "A clear visual hierarchy for data",
-    projectPulseFeature2: "Comfortable mobile and desktop layouts",
-    projectPulseFeature3: "Flexible interface components",
+    workTitle: "Selected work",
+    workLead: "Explore the live sites or try the order bot.",
+    demoProject: "Demo",
     processLabel: "Process",
     processTitle: "From idea to launch in four steps",
     step1Title: "We discuss the idea and goals",
@@ -314,24 +278,12 @@ const translations = {
   }
 };
 
-const projectKeys = {
-  mono: "Mono",
-  nova: "Nova",
-  pulse: "Pulse"
-};
 
 let currentLanguage = "hy";
-let currentProject = null;
-let lastFocusedElement = null;
 
 const header = document.querySelector(".site-header");
 const menuToggle = document.querySelector(".menu-toggle");
 const mobileMenu = document.getElementById("mobile-menu");
-const dialog = document.getElementById("project-dialog");
-const dialogPreview = document.getElementById("dialog-preview");
-const dialogTitle = document.getElementById("dialog-title");
-const dialogDescription = document.getElementById("dialog-description");
-const dialogFeatures = document.getElementById("dialog-features");
 
 function getSavedLanguage() {
   try {
@@ -380,7 +332,6 @@ function applyLanguage(language) {
   const menuIsOpen = menuToggle.getAttribute("aria-expanded") === "true";
   menuToggle.setAttribute("aria-label", menuIsOpen ? dictionary.menuClose : dictionary.menuOpen);
 
-  if (currentProject && dialog.open) renderDialogContent(currentProject);
   saveLanguage(language);
 }
 
@@ -467,55 +418,6 @@ if (canParallax) {
     scene.style.setProperty("--ry", "-8deg");
   });
 }
-
-function renderDialogContent(project) {
-  const suffix = projectKeys[project];
-  const dictionary = translations[currentLanguage];
-  dialogTitle.textContent = dictionary[`project${suffix}Title`];
-  dialogDescription.textContent = dictionary[`project${suffix}Description`];
-  dialogFeatures.replaceChildren();
-
-  for (let index = 1; index <= 3; index += 1) {
-    const item = document.createElement("li");
-    item.textContent = dictionary[`project${suffix}Feature${index}`];
-    dialogFeatures.append(item);
-  }
-}
-
-function openProject(project, trigger) {
-  const sourceCard = document.querySelector(`[data-project="${project}"]`);
-  if (!sourceCard) return;
-
-  currentProject = project;
-  lastFocusedElement = trigger;
-  renderDialogContent(project);
-  dialogPreview.replaceChildren(sourceCard.querySelector(".project-visual").cloneNode(true));
-  document.body.classList.add("dialog-open");
-  dialog.showModal();
-}
-
-document.querySelectorAll("[data-project]").forEach((button) => {
-  button.addEventListener("click", () => openProject(button.dataset.project, button));
-});
-
-document.querySelector(".dialog-close").addEventListener("click", () => dialog.close());
-
-dialog.addEventListener("click", (event) => {
-  if (event.target !== dialog) return;
-  const bounds = dialog.getBoundingClientRect();
-  const inside = event.clientX >= bounds.left && event.clientX <= bounds.right && event.clientY >= bounds.top && event.clientY <= bounds.bottom;
-  if (!inside) dialog.close();
-});
-
-dialog.addEventListener("close", () => {
-  document.body.classList.remove("dialog-open");
-  currentProject = null;
-  lastFocusedElement?.focus();
-});
-
-document.getElementById("dialog-contact").addEventListener("click", () => {
-  dialog.close();
-});
 
 function applyContacts() {
   Object.entries(CONTACTS).forEach(([channel, contact]) => {
