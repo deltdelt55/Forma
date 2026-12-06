@@ -15,10 +15,11 @@ const CONTACTS = {
 const translations = {
   hy: {
     visitBot: "Բացել բոտը",
+    openDemo: "Բացել դեմոն",
     visitSite: "Բացել կայքը",
     foryxCopy: "Իմ կայքն ու պատվերների Telegram բոտը։ Հաճախորդն ընտրում է ծառայությունը, նկարագրում խնդիրը, և հայտը հասնում է ինձ։",
-    nomaCopy: "Ճարտարապետական ստուդիայի պորտֆոլիո՝ նախագծերի պատկերասրահով և պատվերի ձևով։",
-    bladeCopy: "Բարբերշոփի կայք՝ գնացուցակով, վարպետների էջով և առցանց գրանցման օրինակով։",
+    nomaCopy: "Ճարտարապետական նախագծերի պատկերասրահ և պատվերի ձև։ Լրացված բրիֆը կարող եք ներբեռնել․ այն ստուդիա չի ուղարկվում։",
+    bladeCopy: "Ծառայությունների գներ, վարպետի ընտրություն և այցի ժամ։ Գրանցումը ցուցադրական է․ տվյալները սերվեր չեն ուղարկվում։",
     liveProject: "Գործող նախագիծ",
     metaTitle: "Foryx — Պատվերով կայքերի ստեղծում",
     metaDescription: "Ժամանակակից, արագ և հարմարավետ կայքեր բիզնեսի, ստարտափների և անձնական նախագծերի համար։",
@@ -103,10 +104,11 @@ const translations = {
 
   ru: {
     visitBot: "Открыть бота",
+    openDemo: "Открыть демо",
     visitSite: "Открыть сайт",
     foryxCopy: "Мой сайт и Telegram-бот для заказов. Клиент выбирает услугу, описывает задачу, и заявка приходит мне в Telegram.",
-    nomaCopy: "Портфолио архитектурной студии с галереей проектов и формой брифа.",
-    bladeCopy: "Сайт барбершопа с ценами, мастерами и демоверсией записи на стрижку.",
+    nomaCopy: "Изучите проекты студии и составьте бриф на интерьер. Бриф можно скачать файлом. Заявка в студию не отправляется.",
+    bladeCopy: "Посмотрите цены, выберите мастера и время стрижки. Форма работает в браузере и не бронирует визит.",
     liveProject: "Действующий проект",
     metaTitle: "Foryx — Создание сайтов на заказ",
     metaDescription: "Современные, быстрые и удобные сайты для бизнеса, стартапов и личных проектов.",
@@ -191,10 +193,11 @@ const translations = {
 
   en: {
     visitBot: "Open bot",
+    openDemo: "Open demo",
     visitSite: "Open website",
     foryxCopy: "My studio website and Telegram order bot. Clients choose a service and describe their project, and I receive their request in Telegram.",
-    nomaCopy: "An architecture portfolio with a project gallery and a design brief form.",
-    bladeCopy: "A barbershop website with service prices, barber profiles and a demo booking form.",
+    nomaCopy: "Explore the studio’s projects and create an interior design brief. You can download the brief. No enquiry is sent to the studio.",
+    bladeCopy: "Browse prices, pick a barber and choose a time. The form runs in your browser and doesn’t reserve an appointment.",
     liveProject: "Live project",
     metaTitle: "Foryx — Custom Website Design & Development",
     metaDescription: "Modern, fast, and user-friendly websites for businesses, startups, and personal projects.",
